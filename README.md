@@ -23,7 +23,7 @@
 ## 📫 Connect with Me  
 - 🌍 [LinkedIn](https://www.linkedin.com/)  
 - ✉️ [**martinarielramos@example.com**](mailto:martinarielramos329@gmail.com)
-- [Eductive Github Profile]()  
+- [Educative Github Profile]()  
 
 ---
 
